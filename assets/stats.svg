@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="phantom stats --year  # syncing…">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="phantom stats --year">
   <style>text { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; }</style>
   <rect x="0.5" y="0.5" width="1199" height="419" rx="14" fill="#0a0a0a" stroke="#27272a"/>
-  <text x="40" y="56" font-size="26" fill="#52525b">$ phantom stats --year  # syncing…</text>
+  <text x="40" y="56" font-size="26" fill="#52525b">$ phantom stats --year</text>
   <line x1="1" y1="86" x2="1199" y2="86" stroke="#27272a"/>
   <line x1="600.0" y1="110" x2="600.0" y2="396" stroke="#27272a"/>
   <line x1="40" y1="253" x2="1160" y2="253" stroke="#27272a"/>
-  <text x="48" y="168" font-size="72" font-weight="700" fill="#fafafa" letter-spacing="-2">···</text>
+  <text x="48" y="168" font-size="72" font-weight="700" fill="#fafafa" letter-spacing="-2">19</text>
   <text x="48" y="208" font-size="30" fill="#a1a1aa">contributions</text>
-  <text x="648" y="168" font-size="72" font-weight="700" fill="#fafafa" letter-spacing="-2">···</text>
+  <text x="648" y="168" font-size="72" font-weight="700" fill="#fafafa" letter-spacing="-2">11</text>
   <text x="648" y="208" font-size="30" fill="#a1a1aa">public repos</text>
-  <text x="48" y="335" font-size="72" font-weight="700" fill="#fafafa" letter-spacing="-2">···</text>
+  <text x="48" y="335" font-size="72" font-weight="700" fill="#fafafa" letter-spacing="-2">8</text>
   <text x="48" y="375" font-size="30" fill="#a1a1aa">stars</text>
-  <text x="648" y="335" font-size="72" font-weight="700" fill="#fafafa" letter-spacing="-2">···</text>
+  <text x="648" y="335" font-size="72" font-weight="700" fill="#fafafa" letter-spacing="-2">3</text>
   <text x="648" y="375" font-size="30" fill="#a1a1aa">followers</text>
 </svg>

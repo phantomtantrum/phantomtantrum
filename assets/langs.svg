@@ -1,9 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 268" width="1200" height="268" role="img" aria-label="phantom langs --top">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 424" width="1200" height="424" role="img" aria-label="phantom langs --top">
   <style>text { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; }</style>
-  <rect x="0.5" y="0.5" width="1199" height="267" rx="14" fill="#0a0a0a" stroke="#27272a"/>
+  <rect x="0.5" y="0.5" width="1199" height="423" rx="14" fill="#0a0a0a" stroke="#27272a"/>
   <text x="40" y="56" font-size="26" fill="#52525b">$ phantom langs --top</text>
   <line x1="1" y1="86" x2="1199" y2="86" stroke="#27272a"/>
   <clipPath id="bar"><rect x="40" y="116" width="1120" height="26" rx="13"/></clipPath>
   <rect x="40" y="116" width="1120" height="26" rx="13" fill="#18181b"/>
-  <text x="40" y="216" font-size="28" fill="#52525b">waiting for the first sync…</text>
+  <rect x="40.0" y="116" width="508.2" height="26" fill="#fafafa" clip-path="url(#bar)"/>
+  <rect x="548.2" y="116" width="277.9" height="26" fill="#d4d4d8" clip-path="url(#bar)"/>
+  <rect x="826.1" y="116" width="142.9" height="26" fill="#a1a1aa" clip-path="url(#bar)"/>
+  <rect x="969.0" y="116" width="110.4" height="26" fill="#71717a" clip-path="url(#bar)"/>
+  <rect x="1079.4" y="116" width="80.6" height="26" fill="#52525b" clip-path="url(#bar)"/>
+  <rect x="40" y="188" width="26" height="26" rx="6" fill="#fafafa"/>
+  <text x="84" y="212" font-size="34" fill="#fafafa">python</text>
+  <text x="560" y="212" font-size="30" fill="#a1a1aa" text-anchor="end">45.4%</text>
+  <rect x="640" y="188" width="26" height="26" rx="6" fill="#d4d4d8"/>
+  <text x="684" y="212" font-size="34" fill="#fafafa">shell</text>
+  <text x="1160" y="212" font-size="30" fill="#a1a1aa" text-anchor="end">24.8%</text>
+  <rect x="40" y="266" width="26" height="26" rx="6" fill="#a1a1aa"/>
+  <text x="84" y="290" font-size="34" fill="#fafafa">html</text>
+  <text x="560" y="290" font-size="30" fill="#a1a1aa" text-anchor="end">12.8%</text>
+  <rect x="640" y="266" width="26" height="26" rx="6" fill="#71717a"/>
+  <text x="684" y="290" font-size="34" fill="#fafafa">css</text>
+  <text x="1160" y="290" font-size="30" fill="#a1a1aa" text-anchor="end">9.9%</text>
+  <rect x="40" y="344" width="26" height="26" rx="6" fill="#52525b"/>
+  <text x="84" y="368" font-size="34" fill="#fafafa">javascript</text>
+  <text x="560" y="368" font-size="30" fill="#a1a1aa" text-anchor="end">7.2%</text>
 </svg>

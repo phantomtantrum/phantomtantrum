@@ -1,8 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 373" width="1200" height="373" role="img" aria-label="phantom log --graph  # syncing…">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 373" width="1200" height="373" role="img" aria-label="phantom log --graph">
   <style>text { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; }</style>
   <rect x="0.5" y="0.5" width="1199" height="372" rx="14" fill="#0a0a0a" stroke="#27272a"/>
-  <text x="40" y="56" font-size="26" fill="#52525b">$ phantom log --graph  # syncing…</text>
+  <text x="40" y="56" font-size="26" fill="#52525b">$ phantom log --graph</text>
   <line x1="1" y1="86" x2="1199" y2="86" stroke="#27272a"/>
+  <text x="46" y="134" font-size="20" fill="#52525b">dec</text>
+  <text x="130" y="134" font-size="20" fill="#52525b">jan</text>
+  <text x="214" y="134" font-size="20" fill="#52525b">feb</text>
+  <text x="298" y="134" font-size="20" fill="#52525b">mar</text>
+  <text x="402" y="134" font-size="20" fill="#52525b">apr</text>
+  <text x="486" y="134" font-size="20" fill="#52525b">may</text>
+  <text x="592" y="134" font-size="20" fill="#52525b">jun</text>
+  <text x="676" y="134" font-size="20" fill="#52525b">jul</text>
+  <text x="760" y="134" font-size="20" fill="#52525b">aug</text>
+  <text x="864" y="134" font-size="20" fill="#52525b">sep</text>
+  <text x="948" y="134" font-size="20" fill="#52525b">oct</text>
+  <text x="1032" y="134" font-size="20" fill="#52525b">nov</text>
   <rect x="46" y="150" width="17" height="17" rx="4" fill="#18181b"/>
   <rect x="46" y="171" width="17" height="17" rx="4" fill="#18181b"/>
   <rect x="46" y="192" width="17" height="17" rx="4" fill="#18181b"/>
@@ -356,24 +368,21 @@
   <rect x="1096" y="150" width="17" height="17" rx="4" fill="#18181b"/>
   <rect x="1096" y="171" width="17" height="17" rx="4" fill="#18181b"/>
   <rect x="1096" y="192" width="17" height="17" rx="4" fill="#18181b"/>
-  <rect x="1096" y="213" width="17" height="17" rx="4" fill="#18181b"/>
-  <rect x="1096" y="234" width="17" height="17" rx="4" fill="#18181b"/>
-  <rect x="1096" y="255" width="17" height="17" rx="4" fill="#18181b"/>
+  <rect x="1096" y="213" width="17" height="17" rx="4" fill="#71717a"/>
+  <rect x="1096" y="234" width="17" height="17" rx="4" fill="#3f3f46"/>
+  <rect x="1096" y="255" width="17" height="17" rx="4" fill="#3f3f46"/>
   <rect x="1096" y="276" width="17" height="17" rx="4" fill="#18181b"/>
-  <rect x="1116" y="150" width="17" height="17" rx="4" fill="#18181b"/>
-  <rect x="1116" y="171" width="17" height="17" rx="4" fill="#18181b"/>
+  <rect x="1116" y="150" width="17" height="17" rx="4" fill="#3f3f46"/>
+  <rect x="1116" y="171" width="17" height="17" rx="4" fill="#3f3f46"/>
   <rect x="1116" y="192" width="17" height="17" rx="4" fill="#18181b"/>
-  <rect x="1116" y="213" width="17" height="17" rx="4" fill="#18181b"/>
-  <rect x="1116" y="234" width="17" height="17" rx="4" fill="#18181b"/>
-  <rect x="1116" y="255" width="17" height="17" rx="4" fill="#18181b"/>
-  <rect x="1116" y="276" width="17" height="17" rx="4" fill="#18181b"/>
-  <rect x="1138" y="150" width="17" height="17" rx="4" fill="#18181b"/>
-  <rect x="1138" y="171" width="17" height="17" rx="4" fill="#18181b"/>
-  <rect x="1138" y="192" width="17" height="17" rx="4" fill="#18181b"/>
-  <rect x="1138" y="213" width="17" height="17" rx="4" fill="#18181b"/>
-  <rect x="1138" y="234" width="17" height="17" rx="4" fill="#18181b"/>
-  <rect x="1138" y="255" width="17" height="17" rx="4" fill="#18181b"/>
-  <rect x="1138" y="276" width="17" height="17" rx="4" fill="#18181b"/>
+  <rect x="1116" y="213" width="17" height="17" rx="4" fill="#3f3f46"/>
+  <rect x="1116" y="234" width="17" height="17" rx="4" fill="#3f3f46"/>
+  <rect x="1116" y="255" width="17" height="17" rx="4" fill="#3f3f46"/>
+  <rect x="1116" y="276" width="17" height="17" rx="4" fill="#3f3f46"/>
+  <rect x="1138" y="150" width="17" height="17" rx="4" fill="#3f3f46"/>
+  <rect x="1138" y="171" width="17" height="17" rx="4" fill="#3f3f46"/>
+  <rect x="1138" y="192" width="17" height="17" rx="4" fill="#71717a"/>
+  <rect x="1138" y="213" width="17" height="17" rx="4" fill="#fafafa"/>
   <text x="985" y="349" font-size="20" fill="#52525b" text-anchor="end">less</text>
   <rect x="1005" y="335" width="17" height="17" rx="4" fill="#18181b"/>
   <rect x="1026" y="335" width="17" height="17" rx="4" fill="#3f3f46"/>
