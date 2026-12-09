@@ -14,16 +14,14 @@
 
 ```zsh
 phantom ~ % whoami
-  name      phantom
-  role      software engineer · backend, desktop & security
-  focus     cryptography · market data · ai agents · terminals
-  langs     python · c# · typescript · go · rust
-  motto     "security is a process, not a product."
+  role    backend · desktop · security
+  focus   crypto · market data · agents
+  langs   python · c# · ts · go · rust
 
 phantom ~ % cat now.txt
-  → shipping graf-phantom: a terminal that maps hidden connections
-  → multi-agent systems on the claude api
-  → learning: distributed systems, rust async, applied crypto
+  → shipping graf-phantom
+  → multi-agent systems on claude
+  → learning rust async & crypto
 ```
 
 <br/>
@@ -48,8 +46,8 @@ phantom ~ % cat now.txt
 <tr>
 <td width="50%" valign="top">
 
-### [`privatechain`](https://github.com/phantomtantrum/PRIVATECHAIN)
-End-to-end encrypted web messenger on the Signal protocol model: **X3DH**, **Double Ratchet**, sender keys for groups. The server stores only ciphertext. Multi-device, safety numbers, disappearing messages.
+#### [privatechain](https://github.com/phantomtantrum/PRIVATECHAIN)
+E2E-encrypted messenger on the Signal protocol model (**X3DH**, **Double Ratchet**). The server only ever sees ciphertext.
 
 ![](https://img.shields.io/badge/TypeScript-000?style=flat-square&logo=typescript&logoColor=white)
 ![](https://img.shields.io/badge/PostgreSQL-000?style=flat-square&logo=postgresql&logoColor=white)
@@ -59,8 +57,8 @@ End-to-end encrypted web messenger on the Signal protocol model: **X3DH**, **Dou
 </td>
 <td width="50%" valign="top">
 
-### [`graf-phantom`](https://github.com/phantomtantrum/Graf-Phantom)
-Monochrome TUI that maps hidden connections: on-chain money flows, which local process talks to whom, aircraft overhead, code structure. Built around an AI agent with tool use.
+#### [graf-phantom](https://github.com/phantomtantrum/Graf-Phantom)
+Terminal that maps hidden connections: on-chain money, local network traffic, aircraft overhead, code. Driven by an AI agent.
 
 ![](https://img.shields.io/badge/Go-000?style=flat-square&logo=go&logoColor=white)
 ![](https://img.shields.io/badge/Bubble_Tea-000?style=flat-square)
@@ -72,8 +70,8 @@ Monochrome TUI that maps hidden connections: on-chain money flows, which local p
 <tr>
 <td width="50%" valign="top">
 
-### [`quant-phantom`](https://github.com/phantomtantrum/Quant-Phantom)
-Native desktop crypto-futures terminal, a lightweight TradingView alternative. Rust core streams Binance WebSockets; multi-chart layouts, L2 order book, drawing tools and a paper-trading engine.
+#### [quant-phantom](https://github.com/phantomtantrum/Quant-Phantom)
+Native crypto-futures terminal. Rust streams Binance WebSockets; multi-chart, L2 order book, paper trading.
 
 ![](https://img.shields.io/badge/Rust-000?style=flat-square&logo=rust&logoColor=white)
 ![](https://img.shields.io/badge/Tauri_v2-000?style=flat-square&logo=tauri&logoColor=white)
@@ -83,8 +81,8 @@ Native desktop crypto-futures terminal, a lightweight TradingView alternative. R
 </td>
 <td width="50%" valign="top">
 
-### [`obsidian`](https://github.com/phantomtantrum/OBSIDIAN)
-Personal trading intelligence for an OKX account: portfolio analytics, risk engine, market radar, trading journal and an AI analyst grounded in your own data.
+#### [obsidian](https://github.com/phantomtantrum/OBSIDIAN)
+Trading intelligence for an OKX account: analytics, risk engine, journal and an AI analyst.
 
 ![](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![](https://img.shields.io/badge/Fastify-000?style=flat-square&logo=fastify&logoColor=white)
@@ -96,8 +94,8 @@ Personal trading intelligence for an OKX account: portfolio analytics, risk engi
 <tr>
 <td width="50%" valign="top">
 
-### [`quantphantom`](https://github.com/phantomtantrum/QuantPhantom100)
-Quant research terminal: every USDⓈ-M perpetual on Binance and OKX in one live table, whale and liquidation radar, pattern detection, rendered in black-and-white WebGL.
+#### [quantphantom](https://github.com/phantomtantrum/QuantPhantom100)
+Quant terminal: every Binance and OKX perpetual live, whale and liquidation radar, B&W WebGL.
 
 ![](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![](https://img.shields.io/badge/Three.js-000?style=flat-square&logo=threedotjs&logoColor=white)
@@ -107,8 +105,8 @@ Quant research terminal: every USDⓈ-M perpetual on Binance and OKX in one live
 </td>
 <td width="50%" valign="top">
 
-### [`phantom-terminal`](https://github.com/phantomtantrum/phantom-terminal)
-Minimal, slightly haunted zsh setup for macOS: typewriter greeting, passive OSINT, personal finance, exact OKX PnL and scalping tools. No frameworks, nothing to install.
+#### [phantom-terminal](https://github.com/phantomtantrum/phantom-terminal)
+Minimal, slightly haunted zsh for macOS: OSINT, finance, OKX PnL and scalping tools.
 
 ![](https://img.shields.io/badge/zsh-000?style=flat-square&logo=gnubash&logoColor=white)
 ![](https://img.shields.io/badge/macOS-000?style=flat-square&logo=apple&logoColor=white)
@@ -128,9 +126,9 @@ Minimal, slightly haunted zsh setup for macOS: typewriter greeting, passive OSIN
 <br/><br/>
 <img src="assets/langs.svg" width="100%" alt="top languages"/>
 <br/><br/>
-<img src="assets/snake.svg" width="100%" alt="contribution graph"/>
+<img src="assets/graph.svg" width="100%" alt="contribution graph"/>
 
-<sub>rendered daily by <a href=".github/workflows/profile.yml"><code>profile.yml</code></a> · no third-party stat services</sub>
+<sub>rendered daily by <a href=".github/workflows/profile.yml">profile.yml</a></sub>
 
 </div>
 
