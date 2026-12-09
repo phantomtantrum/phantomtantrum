@@ -16,7 +16,7 @@
 phantom ~ % whoami
   role    backend · desktop · security
   focus   crypto · market data · agents
-  langs   python · c# · ts · go · rust
+  langs   python · c# · js · html/css
 
 phantom ~ % cat now.txt
   → shipping graf-phantom
@@ -30,11 +30,9 @@ phantom ~ % cat now.txt
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,cs,ts,js,go,rust,html,css&theme=dark&perline=8" alt="languages"/>
+<img src="https://skillicons.dev/icons?i=py,cs,js,html,css&theme=dark" alt="languages: python, c#, javascript, html, css"/>
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tauri,nodejs,tailwind,vite,threejs,django,flask&theme=dark&perline=9" alt="frameworks"/>
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite,docker,bash,git,linux,apple&theme=dark&perline=8" alt="infra"/>
+<img src="https://skillicons.dev/icons?i=django,flask,react,postgres,docker,git&theme=dark" alt="tools: django, flask, react, postgresql, docker, git"/>
 
 </div>
 
@@ -139,7 +137,6 @@ Minimal, slightly haunted zsh for macOS: OSINT, finance, OKX PnL and scalping to
 <div align="center">
 
 <a href="mailto:draburststudent@gmail.com"><img src="https://img.shields.io/badge/email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="email"/></a>
-<a href="https://github.com/phantomtantrum"><img src="https://img.shields.io/badge/github-000000?style=for-the-badge&logo=github&logoColor=white" alt="github"/></a>
 
 <br/><br/>
 
