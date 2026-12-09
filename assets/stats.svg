@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" role="img" aria-label="phantom stats --year   # syncing…">
+  <style>text { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace; }</style>
+  <rect x="0.5" y="0.5" width="1199" height="229" rx="14" fill="#0a0a0a" stroke="#27272a"/>
+  <text x="36" y="48" font-size="18" fill="#52525b">$ phantom stats --year   # syncing…</text>
+  <line x1="1" y1="70" x2="1199" y2="70" stroke="#27272a"/>
+  <text x="36" y="150" font-size="52" font-weight="700" fill="#fafafa" letter-spacing="-1">···</text>
+  <text x="36" y="182" font-size="18" fill="#a1a1aa">contributions</text>
+  <text x="36" y="205" font-size="14" fill="#52525b">last 12 months</text>
+  <line x1="300" y1="98" x2="300" y2="200" stroke="#27272a"/>
+  <text x="318" y="150" font-size="52" font-weight="700" fill="#fafafa" letter-spacing="-1">···</text>
+  <text x="318" y="182" font-size="18" fill="#a1a1aa">public repos</text>
+  <text x="318" y="205" font-size="14" fill="#52525b">owned, no forks</text>
+  <line x1="582" y1="98" x2="582" y2="200" stroke="#27272a"/>
+  <text x="600" y="150" font-size="52" font-weight="700" fill="#fafafa" letter-spacing="-1">···</text>
+  <text x="600" y="182" font-size="18" fill="#a1a1aa">stars</text>
+  <text x="600" y="205" font-size="14" fill="#52525b">across public repos</text>
+  <line x1="864" y1="98" x2="864" y2="200" stroke="#27272a"/>
+  <text x="882" y="150" font-size="52" font-weight="700" fill="#fafafa" letter-spacing="-1">···</text>
+  <text x="882" y="182" font-size="18" fill="#a1a1aa">followers</text>
+  <text x="882" y="205" font-size="14" fill="#52525b">on github</text>
+</svg>

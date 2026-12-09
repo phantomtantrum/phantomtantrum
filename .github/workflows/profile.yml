@@ -1,0 +1,51 @@
+name: profile
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "assets/stats.svg"
+      - "assets/langs.svg"
+      - "assets/snake.svg"
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile
+  cancel-in-progress: true
+
+jobs:
+  telemetry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Render stats and languages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: python .github/scripts/stats.py
+
+      - name: Render contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#fafafa&color_dots=#18181b,#3f3f46,#71717a,#a1a1aa,#fafafa
+
+      - name: Commit refreshed assets
+        run: |
+          cp dist/snake.svg assets/snake.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats.svg assets/langs.svg assets/snake.svg
+          git diff --cached --quiet || git commit -m "chore: refresh profile telemetry"
+          git push

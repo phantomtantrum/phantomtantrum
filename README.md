@@ -1,16 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:18181b&height=170&section=header&text=ph%C3%A4ntom&fontSize=64&fontColor=ffffff&fontAlign=50&fontAlignY=42&desc=software%20engineer%20%C2%B7%20ukraine&descSize=16&descAlignY=72&descAlign=50" width="100%" alt="phantom"/>
+<img src="assets/header.svg" width="100%" alt="phäntom — software engineer · backend · desktop · security"/>
 
-<a href="https://github.com/phantomtantrum">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2600&pause=900&color=FFFFFF&center=true&vCenter=true&width=640&lines=end-to-end+encrypted+messaging;native+trading+terminals+in+Rust+%2B+React;AI+agents+that+use+real+tools;security+tooling+for+your+own+machine" alt="typing"/>
-</a>
+<br/><br/>
 
-<br/>
-
-<img src="https://img.shields.io/badge/status-building-000000?style=flat-square&labelColor=18181b&color=000000" alt="status"/>
+<img src="https://img.shields.io/badge/status-building-000000?style=flat-square&labelColor=18181b" alt="status"/>
 <img src="https://img.shields.io/badge/based_in-Ukraine-000000?style=flat-square&labelColor=18181b" alt="location"/>
-<img src="https://komarev.com/ghpvc/?username=phantomtantrum&style=flat-square&color=000000&label=profile+views" alt="views"/>
+<img src="https://img.shields.io/badge/open_to-collaboration-000000?style=flat-square&labelColor=18181b" alt="open to collaboration"/>
 
 </div>
 
@@ -128,10 +124,13 @@ Minimal, slightly haunted zsh setup for macOS: typewriter greeting, passive OSIN
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=phantomtantrum&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=000000&title_color=ffffff&text_color=a1a1aa&icon_color=ffffff&ring_color=ffffff" alt="stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=phantomtantrum&layout=compact&langs_count=8&hide_border=true&bg_color=000000&title_color=ffffff&text_color=a1a1aa" alt="languages"/>
+<img src="assets/stats.svg" width="100%" alt="github stats"/>
+<br/><br/>
+<img src="assets/langs.svg" width="100%" alt="top languages"/>
+<br/><br/>
+<img src="assets/snake.svg" width="100%" alt="contribution graph"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=phantomtantrum&bg_color=000000&color=a1a1aa&line=ffffff&point=ffffff&area=true&area_color=27272a&hide_border=true&custom_title=commit%20activity" alt="activity"/>
+<sub>rendered daily by <a href=".github/workflows/profile.yml"><code>profile.yml</code></a> · no third-party stat services</sub>
 
 </div>
 
@@ -147,7 +146,5 @@ Minimal, slightly haunted zsh setup for macOS: typewriter greeting, passive OSIN
 <br/><br/>
 
 <sub><code>phantom ~ % exit</code></sub>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:18181b,100:000000&height=4&section=footer" width="100%" alt=""/>
 
 </div>
