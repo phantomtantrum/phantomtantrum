@@ -383,6 +383,7 @@
   <rect x="1138" y="171" width="17" height="17" rx="4" fill="#3f3f46"/>
   <rect x="1138" y="192" width="17" height="17" rx="4" fill="#71717a"/>
   <rect x="1138" y="213" width="17" height="17" rx="4" fill="#fafafa"/>
+  <rect x="1138" y="234" width="17" height="17" rx="4" fill="#18181b"/>
   <text x="985" y="349" font-size="20" fill="#52525b" text-anchor="end">less</text>
   <rect x="1005" y="335" width="17" height="17" rx="4" fill="#18181b"/>
   <rect x="1026" y="335" width="17" height="17" rx="4" fill="#3f3f46"/>
