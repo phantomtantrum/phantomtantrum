@@ -116,22 +116,6 @@ Minimal, slightly haunted zsh for macOS: OSINT, finance, OKX PnL and scalping to
 
 <br/>
 
-## ◼ telemetry
-
-<div align="center">
-
-<img src="assets/stats.svg" width="100%" alt="github stats"/>
-<br/><br/>
-<img src="assets/langs.svg" width="100%" alt="top languages"/>
-<br/><br/>
-<img src="assets/graph.svg" width="100%" alt="contribution graph"/>
-
-<sub>rendered daily by <a href=".github/workflows/profile.yml">profile.yml</a></sub>
-
-</div>
-
-<br/>
-
 ## ◼ contact
 
 <div align="center">
